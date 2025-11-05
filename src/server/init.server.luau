@@ -1,1 +1,1 @@
-print("Hello world, this is the server")
+print("Hello world, this is the server!")
