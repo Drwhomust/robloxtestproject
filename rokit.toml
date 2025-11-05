@@ -5,3 +5,4 @@
 
 [tools]
 rojo = "rojo-rbx/rojo@7.6.0"
+wally-package-types = "JohnnyMorganz/wally-package-types@1.6.2"
